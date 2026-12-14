@@ -32,5 +32,5 @@ app.get('*', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`[RED SOFTWARE PORTFOLIO] Live on port ${PORT}`);
+  console.log(`[RED SOFTWARE TEAM LTD] Running on port ${PORT}`);
 });

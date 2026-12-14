@@ -1,7 +1,7 @@
 {
-  "name": "redsoftware-portfolio",
+  "name": "red-software-team-ltd-seo",
   "version": "1.0.0",
-  "description": "RED SOFTWARE TEAM - Official Portfolio, SEO & Cloud Solutions",
+  "description": "RED SOFTWARE TEAM LTD | Уебсайтове, Приложения, AI Автоматизация, Бизнес Софтуер, Cloud Hosting, SEO България",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
